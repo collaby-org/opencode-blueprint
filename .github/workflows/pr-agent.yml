@@ -38,7 +38,7 @@ jobs:
         if: ${{ env.LLM_API_KEY != '' }}
         # Pinned to the main commit of 2026-10-20 (b4c3d11). Bump it
         # deliberately in review; a mutable @main receives this job's secrets.
-        uses: the-pr-agent/pr-agent@b4c3d11d2247dce6f716074c5352c3f97d6564df
+        uses: the-pr-agent/pr-agent@7d2f080b63e2cd0d8f783491baac9e6b89b834e2
         env:
           OPENAI__API_BASE: ${{ secrets.LLM_API_BASE }}
           OPENAI__KEY: ${{ secrets.LLM_API_KEY }}
